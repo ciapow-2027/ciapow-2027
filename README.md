@@ -1,58 +1,65 @@
-## Hi there! 👋 I'm Alicia
+### Hi there! 👋 I'm Alicia Zinta Maharani
 
-🎓 Information Technology Student | Aspiring Developer
+🎓 **Information Technology Student | Aspiring Developer**
 
 Welcome to my GitHub profile!
 
-I'm an Information Technology student who is passionate about technology, programming, and software development.
+I'm an Information Technology student at UIN Salatiga who is passionate about technology, programming, web & mobile development, and UI/UX design.
 
-- 🌱 Currently learning HTML, CSS, JavaScript, and Python
-- 🎓 Studying Information Technology
-- 💻 Interested in Web Development and Software Development
-- 🚀 Always excited to learn new technologies
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### Languages & Technologies
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,flutter,mysql,vscode,git,github" />
+- 🌱 Currently building web and mobile applications using HTML, CSS, JavaScript, and Flutter
+- 🎓 Studying Information Technology (S1 Teknologi Informasi)
+- 💻 Interested in Web Development, Mobile App Development, and UI/UX Design
+- 🚀 Actively involved in campus tech organizations, ambassador programs, and collaborative projects
+- 📚 Balancing academic tech projects with real-world work and leadership experiences
 
 ---
 
-## 📊 GitHub Statistics
+### 🌟 Activities, Leadership & Experience
 
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" height="150" />
-
----
-
-## 🌐 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/USERNAME)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailkamu@gmail.com)
+- **Public Image Department (Humas) — HMPS TI UIN Salatiga**  
+  Manage external communication, and public relations to represent the Information Technology student association and engage with the broader community.
+- **MySkill Campus Ambassador**  
+  Represent MySkill on campus by promoting digital skill development, sharing career-readiness resources, and encouraging students to upskill in technology and professional fields.
+- **Work Experience (Food & Beverage / Café)**  
+  Developed strong interpersonal communication, teamwork, adaptability, and time management skills in a fast-paced customer service environment while balancing full-time university studies.
 
 ---
 
-## ✨ A Little About Me
+### 🛠️ Tech Stack & Skills
 
-"Every expert was once a beginner."
+**Languages & Technologies**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,flutter,dart,mysql,figma,vscode,git,github" alt="Tech Stack" />
+</p>
 
-I'm still learning, exploring, and building new things.
+---
 
-Thank you for visiting my profile! 💜
-<!--
-**ciapow-2027/ciapow-2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 GitHub Statistics
 
-Here are some ideas to get you started:
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ciapow-2027&show_icons=true&theme=tokyonight&hide_border=true" alt="ciapow-2027's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ciapow-2027&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Connect With Me
+
+<p>
+  <a href="https://github.com/ciapow-2027">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:aliciazinta20@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-800000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+### ✨ A Little About Me
+
+> *"Every expert was once a beginner."*
+
+I'm still learning, exploring, and building new things. This GitHub profile is a place where I share my academic projects, coding experiments, and personal growth journey.
+
+Thank you for visiting my profile! 🤍

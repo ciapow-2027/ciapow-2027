@@ -37,8 +37,8 @@ I'm an Information Technology student at UIN Salatiga who is passionate about te
 ### 📊 GitHub Statistics
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ciapow-2027&show_icons=true&theme=tokyonight&hide_border=true" alt="ciapow-2027's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ciapow-2027&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=ciapow-2027&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ciapow-2027&theme=tokyonight" alt="Most Used Languages" />
 </p>
 
 ---
@@ -48,6 +48,9 @@ I'm an Information Technology student at UIN Salatiga who is passionate about te
 <p>
   <a href="https://github.com/ciapow-2027">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/azznmaa">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:aliciazinta20@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-800000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />

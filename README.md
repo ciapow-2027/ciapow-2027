@@ -29,7 +29,7 @@ I'm an Information Technology student at UIN Salatiga who is passionate about te
 
 **Languages & Technologies**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,phyton,flutter,dart,mysql,figma,vscode,git,github" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,flutter,dart,mysql,figma,vscode,git,github" alt="Tech Stack" />
 </p>
 
 ---
